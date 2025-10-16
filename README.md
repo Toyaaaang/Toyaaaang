@@ -5,15 +5,13 @@
 </p>
 
 <p align="center">
-🚀 Currently building a <strong>Progressive Web-Based Warehouse Operations Management System</strong><br />
-for Quezelco I — improving inventory, procurement, and analytics through modern web tech.
+🚀 Always building something new—from warehouse management platforms to real-time dashboards. I love tackling complex problems and transforming them into seamless user experiences with modern web tech.
 </p>
 
 <p align="center"><i>“Code like it’s production, debug like it’s war.”</i></p>
 
 # 💫 About Me:
-<br>🔭 I’m currently working on a Progressive Web-Based Warehouse Operations Management System for Quezelco I  <br>🌱 I’m currently learning WebSockets, CI/CD pipelines, and system design patterns <br>💬 Ask me about Next.js, Prisma, PostgreSQL, and migrating from Django to modern stacks  <br>👨‍🎓 I’m an IT student with a passion for building real-world solutions that don’t just work — but scale  <br>📦 I'm also obsessed with clean APIs, real-time UX, and intelligent notification systems  <br>⚡ Fun fact: I once `git commit --amend`ed my way out of a bad life decision. Still not sure if it pushed to origin.<br>
-
+<br>🔭 Currently working on ambitious web applications that blend real-world logic and real-time magic.<br>🌱 Deep-diving into WebSockets, CI/CD pipelines, and system design patterns.<br>💬 Ask me about Next.js, Prisma, PostgreSQL, and migrating from Django to modern stacks.<br>👨‍🎓 IT student passionate about building solutions that don’t just work—they scale.<br>📦 Obsessed with clean APIs, real-time UX, and notification systems that actually feel smart.<br>⚡ Fun fact: I once `git commit --amend`ed my way out of a bad life decision. Still not sure if it pushed to origin.<br>
 
 ## 🌐 Socials:
 ![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/xtoya_isdopee) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@@tooyaang) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:workestoya8@gmail.com) 
@@ -47,12 +45,12 @@ for Quezelco I — improving inventory, procurement, and analytics through moder
 
 | Field              | Details                                                                 |
 |-------------------|-------------------------------------------------------------------------|
-| **Full Name**      | John Estoya(aka XToya.Dev)                                                    |
+| **Full Name**      | John Estoya (aka XToya.Dev)                                             |
 | **Location**       | Philippines 🇵🇭                                                         |
 | **Status**         | Final-year IT student 📚                                                |
-| **Focus Area**     | Full Stack Web Development                |
-| **Capstone Title** | _Progressive Web-Based Warehouse Operations Management System for Quezelco I_ |
-| **Stack Mastery**  | Next.js, Prisma, PostgreSQL, Redis, TailwindCSS, NextAuth, Django |
+| **Focus Area**     | Full Stack Web Development                                              |
+| **Capstone Title** | _Progressive Web-Based Warehouse Operations Management System_           |
+| **Stack Mastery**  | Next.js, Prisma, PostgreSQL, Redis, TailwindCSS, NextAuth, Django       |
 | **Tech Philosophy**| Clean code, scalable systems, and real-time everything ⚡               |
 | **Currently Learning** | WebSockets, CI/CD, system design basics 🧠                        |
 | **Fun Fact**       | Sometimes I `console.log("my feelings")` to debug real life.            |
