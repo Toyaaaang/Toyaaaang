@@ -1,109 +1,99 @@
-<h1 align="center">John Estoya</h1>
+<h1 align="center">Hi, I'm John Estoya</h1>
 
 <p align="center">
-Full Stack Developer | BS Information Technology Graduate
+  <b>Full-Stack Developer</b> · Next.js · TypeScript · PostgreSQL<br/>
+  I build web apps that model real operations — inventory, users, workflows — and keep them correct under load.
 </p>
 
 <p align="center">
-Passionate about building scalable web applications, solving real-world problems, and creating intuitive user experiences through modern technologies.
+  <a href="mailto:workestoya8@gmail.com"><img src="https://img.shields.io/badge/Email-workestoya8%40gmail.com-D14836?style=flat-square" alt="Email"/></a>
+  <!-- TODO: replace with your real LinkedIn / portfolio URLs, or delete the line -->
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="LinkedIn"/></a>
+  <a href="https://YOUR-PORTFOLIO.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=flat-square" alt="Portfolio"/></a>
 </p>
 
 ---
 
-## About Me
-
-- Bachelor of Science in Information Technology graduate.
-- Passionate about full-stack web development and software engineering.
-- Experienced in developing responsive and database-driven web applications using modern technologies.
-- Interested in backend development, system architecture, RESTful APIs, and real-time applications.
-- Continuously learning new tools and best practices to build reliable, maintainable, and scalable software.
-- Open to opportunities in Web Development, Software Engineering, and IT-related roles.
-
----
-
-## Tech Stack
-
-### Languages
-HTML • CSS • JavaScript • TypeScript • Python • SQL
-
-### Frontend
-React • Next.js • Tailwind CSS • Bootstrap • Chakra UI • Radix UI
-
-### Backend
-Node.js • Express.js • Django • Django REST Framework • REST APIs • JWT Authentication
-
-### Databases
-PostgreSQL • MySQL • SQLite • Prisma ORM • Redis
-
-### Mobile
-React Native • Expo
-
-### Tools & Platforms
-Git • GitHub • Vercel • npm • Windows Terminal • Figma • Adobe Photoshop • Canva
+```ts
+const john = {
+  role: "Full-Stack Developer",
+  based: "Philippines",
+  education: "BS Information Technology",
+  shipsWith: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Tailwind CSS"],
+  alsoUses: ["Django REST Framework", "Express", "Redis", "React Native / Expo"],
+  currentlyDigging: ["System Design", "WebSockets", "CI/CD", "Cloud Deployment"],
+  openTo: ["Full-Stack", "Backend", "Software Engineering"],
+} as const;
+```
 
 ---
 
-## Featured Project
+## Featured Build — Warehouse Operations Management System
 
-### Progressive Web-Based Warehouse Operations Management System
+> Progressive web app for running warehouse operations: inventory tracking, stock movements, user roles, and reporting. Built as my capstone.
 
-A full-stack warehouse management system developed as a capstone project that streamlines inventory tracking, warehouse operations, user management, and reporting.
+<!-- TODO: add these once available. A live demo link is the single biggest upgrade to this profile. -->
+**[Live Demo](https://YOUR-DEMO-URL)** · **[Source Code](https://github.com/Toyaaaang/YOUR-REPO)** · **[Case Study](https://YOUR-WRITEUP-URL)**
 
-**Technologies Used**
+<!-- TODO: add 1 screenshot or GIF here. Store it in this repo, e.g. ./assets/wms-dashboard.png -->
+<!-- <img src="./assets/wms-dashboard.png" alt="WMS dashboard" width="800"/> -->
 
-- Next.js
-- TypeScript
-- Prisma ORM
-- PostgreSQL
-- Tailwind CSS
-- NextAuth
-- Redis
+### Architecture
 
----
+```mermaid
+flowchart LR
+    U["Warehouse staff<br/>(PWA · mobile & desktop)"] -->|HTTPS| N["Next.js App Router<br/>Server Components + API routes"]
+    N --> A["NextAuth<br/>sessions · role-based access"]
+    N --> P["Prisma ORM"]
+    P --> DB[("PostgreSQL")]
+    N --> R[("Redis<br/>caching")]
+```
 
-## Currently Learning
+### Engineering decisions
 
-- System Design
-- CI/CD Pipelines
-- WebSockets
-- Cloud Deployment
-- Software Architecture
+<!-- Keep ONLY rows that are true for your project, and rewrite them in your own words.
+     An interviewer WILL ask you about each one. -->
 
----
+| Decision | Why |
+|---|---|
+| **Stock changes run inside database transactions** | Prevents negative or mismatched inventory when two users move the same item at once. |
+| **Role-based access via NextAuth session data** | Staff, supervisors, and admins see and do different things; enforced on the server, not just hidden in the UI. |
+| **Progressive Web App** | Warehouse staff use phones and tablets on the floor; installable without an app store. |
+| **Redis for frequently-read data** | Dashboard and report queries are read-heavy; caching keeps them fast without hammering Postgres. |
+| **Prisma + typed schema** | One source of truth for the data model, with typed queries and versioned migrations. |
 
-## Connect With Me
-
-- **Email:** workestoya8@gmail.com
-- **Instagram:** https://instagram.com/xtoya_isdopee
-- **TikTok:** https://tiktok.com/@tooyaang
-
----
-
-## GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=Toyaaaang&theme=gotham&hide_border=false&include_all_commits=true&count_private=true)
-
-![](https://nirzak-streak-stats.vercel.app/?user=Toyaaaang&theme=gotham&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Toyaaaang&theme=gotham&hide_border=false&layout=compact)
+<!-- TODO: add 1–3 concrete numbers if you have them, e.g. modules built, user roles, test coverage. -->
 
 ---
 
-## GitHub Trophies
+## Tech I Work With
 
-![](https://github-profile-trophy.vercel.app/?username=Toyaaaang&theme=flat&no-frame=true&margin-w=8)
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,nodejs,express,django,postgres,mysql,prisma,redis,git,github,vercel,figma&perline=9" alt="Tech stack"/>
+</p>
+
+<sub>Also: Django REST Framework · JWT Auth · React Native / Expo · Chakra UI · Radix UI · Bootstrap</sub>
 
 ---
 
-## Biodata
+## Now
 
-| Field | Details |
-|--------|---------|
-| **Full Name** | John Estoya |
-| **Location** | Philippines |
-| **Education** | Bachelor of Science in Information Technology |
-| **Role** | Full Stack Developer |
-| **Specialization** | Web Application Development |
-| **Capstone Project** | Progressive Web-Based Warehouse Operations Management System |
-| **Core Technologies** | Next.js, React, Node.js, TypeScript, Prisma, PostgreSQL |
-| **Career Interests** | Full Stack Development, Backend Development, Software Engineering, IT Support |
+- **Building:** <!-- TODO: what you're working on right now, e.g. "real-time stock updates with WebSockets" -->
+- **Learning:** System design, CI/CD with GitHub Actions, cloud deployment
+- **Looking for:** Full-Stack or Backend roles where I can ship production code and learn from senior engineers
+
+---
+
+## GitHub Activity
+
+<!-- The public instance is rate-limited. Self-host (see notes) and swap the domain below. -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Toyaaaang&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
+    <img src="https://github-readme-stats.vercel.app/api?username=Toyaaaang&show_icons=true&hide_border=true&include_all_commits=true" alt="GitHub stats" height="165"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Toyaaaang&layout=compact&theme=github_dark&hide_border=true"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Toyaaaang&layout=compact&hide_border=true" alt="Top languages" height="165"/>
+  </picture>
+</p>
