@@ -66,7 +66,7 @@ flowchart LR
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Toyaaaang&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="170"/>
+  <img src="https://github-readme-stats-flax-xi-91.vercel.app/api?username=Toyaaaang&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="170"/>
   <img src="https://streak-stats.demolab.com?user=Toyaaaang&theme=tokyonight&hide_border=true" alt="GitHub streak" height="170"/>
 </p>
 
